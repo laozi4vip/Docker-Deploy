@@ -48,7 +48,7 @@ declare -A PORT_MAP=(
   ["ange-clashboard"]="6588:2048"
   ["new-api"]="8090:3000"
   ["libretv"]="8888:8080"
-  ["agent2api"]="3065:3065"
+  ["agent2api"]="7560:3065"
 
 )
 
