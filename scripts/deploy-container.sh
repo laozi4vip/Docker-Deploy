@@ -28,6 +28,8 @@ declare -A IMAGE_MAP=(
   ["ange-clashboard"]="ghcr.io/liandu2024/ange-clashboard:latest"
   ["new-api"]="calciumion/new-api:latest"
   ["libretv"]="ghcr.io/librespark/libretv:latest"
+  ["agent2api"]="aimodcc/agent2api:latest"
+
 )
 
 # ---------- 配置表：端口映射 ----------
@@ -46,6 +48,8 @@ declare -A PORT_MAP=(
   ["ange-clashboard"]="6588:2048"
   ["new-api"]="8090:3000"
   ["libretv"]="8888:8080"
+  ["agent2api"]="3065:3065"
+
 )
 
 # ---------- 配置表：网络模式（未列出的默认 bridge） ----------
@@ -70,6 +74,8 @@ declare -A VOLUME_MAP=(
   ["xh-panel"]="/dockers-data/xh-panel/data:/data,/dockers-data/xh-panel/conf:/app/conf,/var/run/docker.sock:/var/run/docker.sock"
   ["ange-clashboard"]="/dockers-data/ange-clashboard/data:/app/data"
   ["new-api"]="/dockers-data/new-api/data:/data"
+  ["agent2api"]="/dockers-data/agent2api/data:/data"
+
 )
 
 # ---------- 配置表：环境变量（多变量按行分隔，值可含逗号） ----------
@@ -112,7 +118,9 @@ ORDER=(
   ange-clashboard
   new-api
   libretv
+  agent2api
 )
+
 
 # ============================================================
 # 工具函数
