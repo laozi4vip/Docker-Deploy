@@ -29,6 +29,7 @@ declare -A IMAGE_MAP=(
   ["new-api"]="calciumion/new-api:latest"
   ["libretv"]="ghcr.io/librespark/libretv:latest"
   ["agent2api"]="aimodcc/agent2api:latest"
+  ["hongguo-web"]="ghcr.io/kid941005/hongguo-web:latest"
 
 )
 
@@ -49,7 +50,7 @@ declare -A PORT_MAP=(
   ["new-api"]="8090:3000"
   ["libretv"]="8888:8080"
   ["agent2api"]="7560:3065"
-
+  ["hongguo-web"]="8787:8787"
 )
 
 # ---------- 配置表：网络模式（未列出的默认 bridge） ----------
@@ -75,6 +76,7 @@ declare -A VOLUME_MAP=(
   ["ange-clashboard"]="/dockers-data/ange-clashboard/data:/app/data"
   ["new-api"]="/dockers-data/new-api/data:/data"
   ["agent2api"]="/dockers-data/agent2api/data:/data"
+  ["hongguo-web"]="/dockers-data/hongguo-web/data:/app/data"
 
 )
 
